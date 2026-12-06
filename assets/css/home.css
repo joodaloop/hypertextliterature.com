@@ -46,6 +46,19 @@
 .tagline .judah { background: #141c6b; }
 .tagline .nihal { background: #0b64b0; }
 
+/* Stack the title above the tagline below 1024px */
+@media (max-width: 64rem) {
+  .intro {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .intro h1,
+  .tagline { flex: none; }
+
+  .tagline { max-width: 25ch; }
+}
+
 .announce a {
   color: #000;
   text-decoration: underline;
@@ -120,7 +133,6 @@
 .works a,
 .boxes a {
   font-size: var(--link-size);
-  text-wrap: pretty;
 }
 
 /* Mobile: centred title and dates in the header, intro then links stacked */

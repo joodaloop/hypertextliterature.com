@@ -43,6 +43,7 @@ body {
   color: var(--color);
   font-size: var(--base-font-size);
   line-height: 1.6;
+  text-wrap: pretty;
   font-family: var(--font-sans);
   min-height: 100dvh;
 }
