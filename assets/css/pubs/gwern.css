@@ -12,14 +12,13 @@
   max-width: 300px;
   font-weight: 700;
   font-size: 5rem;
-  line-height: 0.8;
+  line-height: 1;
   padding-top: 0.5rem;
 }
 
 .card-white .meta { font-size: 2rem; }
 
 .card-white .bio {
-  font-size: var(--base-font-size);
   line-height: 1.4;
   max-width: 425px;
   margin-top: 1.5rem;
@@ -67,6 +66,16 @@
 }
 
 .boxes a {
-  font-size: 1.25rem;
   line-height: 1.35;
+}
+
+@media (max-width: 40rem) {
+  .card-white .bio,
+  .boxes { margin-top: 0; max-width: none; }
+}
+
+.card-white ::selection {
+  background: #333;
+  color: #fff;
+  text-shadow: none; /* the white skip-ink shadow on links would show as halos */
 }

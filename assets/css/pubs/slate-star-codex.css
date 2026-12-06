@@ -4,9 +4,11 @@
   margin-top: 2rem; /* on top of the 4rem flex gap = 6rem below the announcement */
   background: #f0f0f0;
   font-family: Verdana, Geneva, sans-serif;
+  font-size: 1rem; /* base size for this card: bio inherits it, links are --link-size of it */
 }
 
 .card-blue .card-head {
+  padding-bottom: var(--card-pad-y); /* balance the top padding in the gradient band */
   min-height: 116px;
   align-items: center;
   color: #fff;
@@ -17,12 +19,13 @@
 .card-blue h2,
 .card-blue .meta { font-family: var(--font-raleway); }
 
+.card-blue h2 { line-height: 1; }
+
 .card-blue .card-body {
   padding-top: 2rem;
 }
 
 .card-blue .bio {
-  font-size: var(--base-font-size);
   line-height: 1.55;
 }
 
@@ -38,8 +41,20 @@
 .card-blue .works { gap: 1.4rem; }
 
 .card-blue .works a {
-  font-size: var(--base-font-size);
   line-height: 1.35;
   font-weight: 400;
   color: #0066cc;
+}
+
+/* Mobile text sizes (layout is shared, see home.css) */
+@media (max-width: 40rem) {
+  .card-blue .bio {
+    line-height: 1.5;
+  }
+
+  .card-blue .works { gap: 1.5rem; }
+
+  .card-blue .works a {
+    line-height: 1.2;
+  }
 }

@@ -2,7 +2,6 @@
 
 .card-danluu {
   background: #fff;
-  min-height: 0;
   font-family: "Times New Roman", Times, serif;
 }
 
@@ -12,18 +11,19 @@
   font-weight: 400;
 }
 
-/* intro on the left, list on the right, at every width */
-.card-danluu .card-body {
-  flex-wrap: nowrap;
-}
+/* intro on the left, list on the right on desktop (stacks on mobile, see home.css) */
+@media (min-width: 40.01rem) {
+  .card-danluu .card-body {
+    flex-wrap: nowrap;
+  }
 
-.card-danluu .card-body > * {
-  flex: 1 1 0;
-  min-width: 0;
+  .card-danluu .card-body > * {
+    flex: 1 1 0;
+    min-width: 0;
+  }
 }
 
 .card-danluu .bio {
-  font-size: var(--base-font-size);
   line-height: 1.55;
 }
 
@@ -33,7 +33,6 @@
 
 .card-danluu .works a,
 .card-danluu .works a:hover {
-  font-size: var(--base-font-size);
   line-height: 1.35;
   color: #0000ee;
   text-decoration: underline;

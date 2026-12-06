@@ -34,11 +34,23 @@
 }
 
 .tagline a {
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: -0.03em;
 }
-.tagline .judah { color: #1a1a6e; }
-.tagline .nihal { color: #0b64b0; }
+.tagline .judah,
+.tagline .nihal {
+  color: #fff;
+  padding: 0 2px;
+}
+
+.tagline .judah { background: #141c6b; }
+.tagline .nihal { background: #0b64b0; }
+
+.announce a {
+  color: #000;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 
 .announce {
   max-width: 810px;
@@ -50,19 +62,28 @@
 /* Cards */
 
 .card {
+  --card-pad-x: 2rem;
+  --card-pad-y: calc(var(--card-pad-x) - 0.25rem);
   position: relative;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.05);
   border-radius: 24px;
   box-shadow: inset 0 -2px 8px rgba(0, 0, 0, 0.15);
-  min-height: 589px;
+  min-height: 600px;
+}
+
+/* 4rem flex gap between page sections, 2rem between consecutive cards */
+.card + .card { margin-top: -2rem; }
+
+@media (min-width: 64rem) {
+  .card { --card-pad-x: 3rem; }
 }
 
 .card-head {
   display: flex;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1.25rem 2rem;
+  padding: var(--card-pad-y) var(--card-pad-x) 1.25rem;
 }
 
 .card-head h2 {
@@ -86,7 +107,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 2rem 4rem;
-  padding: 0 2rem 2rem;
+  padding: 0 var(--card-pad-x) var(--card-pad-y);
 }
 
 .card-body > * { flex: 1 1 320px; }
@@ -94,4 +115,85 @@
 .works {
   display: flex;
   flex-direction: column;
+}
+
+.works a,
+.boxes a {
+  font-size: var(--link-size);
+  text-wrap: pretty;
+}
+
+/* Mobile: centred title and dates in the header, intro then links stacked */
+@media (max-width: 40rem) {
+  .home {
+    padding: 3rem 1.4rem 4rem;
+    gap: 3rem;
+  }
+
+  .home .intro h1 { font-size: 4.5rem; }
+
+  .home .tagline,
+  .home .announce,
+  .home .about p { font-size: 1.25rem; }
+
+  .home .about { margin-top: 2rem; }
+  .home .about h2 { font-size: 4.5rem; }
+  .home .about p { margin-bottom: 1.5rem; }
+
+  .home .card { min-height: 0; margin-top: 0; }
+  .home .card + .card { margin-top: -1rem; }
+
+  .home .card .card-head {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 11.25rem;
+    padding: 1.25rem 1rem 2rem;
+    text-align: center;
+  }
+
+  .home .card .card-head h2 {
+    max-width: none;
+    padding-top: 0;
+    font-size: 2.5rem;
+    line-height: 1.17;
+  }
+
+  .home .card .meta {
+    align-items: center;
+    font-size: 1.5rem;
+    line-height: 1.17;
+  }
+
+  .home .card .card-body {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 1.75rem;
+    padding: 1.2rem 1.8rem 1.8rem;
+  }
+
+  .home .card .card-body > * { flex: none; }
+}
+
+/* About section */
+
+.about {
+  max-width: 810px;
+  margin-top: 4rem; /* on top of the 4rem flex gap */
+}
+
+.about h2 {
+  margin-bottom: 2.5rem;
+  font-size: 8rem;
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.05em;
+  color: #000;
+}
+
+.about p {
+  margin-bottom: 2.5rem;
+  font-size: 2rem;
+  line-height: 1.16;
 }

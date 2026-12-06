@@ -2,12 +2,11 @@
 
 .card-ribbon {
   background: #fff;
-  min-height: 0;
 }
 
 .card-ribbon .card-head {
   align-items: flex-start;
-  padding: 2rem;
+  padding: var(--card-pad-y) var(--card-pad-x);
 }
 
 .card-ribbon .meta {
@@ -37,7 +36,6 @@
 
 .card-ribbon .bio {
   font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  font-size: var(--base-font-size);
   line-height: 1.55;
 }
 
@@ -46,7 +44,10 @@
 .card-ribbon .works { gap: 1.4rem; }
 
 .card-ribbon .works a {
-  font-size: var(--base-font-size);
   line-height: 1.35;
   font-weight: 700;
+}
+
+@media (max-width: 40rem) {
+  .home .card-ribbon h2 { flex: none; }
 }

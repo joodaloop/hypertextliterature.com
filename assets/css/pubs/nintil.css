@@ -1,0 +1,47 @@
+/* Nintil */
+
+.card-nintil {
+  background: #fff;
+  font-family: Merriweather, Georgia, serif;
+}
+
+/* straight strip inside the card, clipped by the card's rounded corners */
+.card-nintil::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 0.25rem;
+  background: #ad5044;
+}
+
+.card-nintil .card-head {
+  align-items: flex-start;
+}
+
+.card-nintil h2 {
+  font-weight: 400;
+  color: #ad5044;
+}
+
+.card-nintil .bio {
+  line-height: 1.7;
+}
+
+.card-nintil .bio p { margin-bottom: 1.5rem; }
+
+.card-nintil .works { gap: 1.4rem; }
+
+.card-nintil .works a {
+  font-family: Lato, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #ad5044;
+  text-decoration: none;
+}
+
+.card-nintil .works a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
