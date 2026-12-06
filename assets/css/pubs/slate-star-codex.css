@@ -1,0 +1,45 @@
+/* Slate Star Codex */
+
+.card-blue {
+  margin-top: 2rem; /* on top of the 4rem flex gap = 6rem below the announcement */
+  background: #f0f0f0;
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+.card-blue .card-head {
+  min-height: 116px;
+  align-items: center;
+  color: #fff;
+  background: linear-gradient(180deg, #8babe8 0%, #4667ac 100%);
+  border-radius: 24px 24px 0 0;
+}
+
+.card-blue h2,
+.card-blue .meta { font-family: var(--font-raleway); }
+
+.card-blue .card-body {
+  padding-top: 2rem;
+}
+
+.card-blue .bio {
+  font-size: var(--base-font-size);
+  line-height: 1.55;
+}
+
+.card-blue .bio p { margin-bottom: 1.5rem; }
+.card-blue .bio a { color: #000; text-decoration: underline; }
+
+.card-blue .bio a:hover,
+.card-blue .works a:hover {
+  color: #ff4c33;
+  text-decoration-color: currentColor;
+}
+
+.card-blue .works { gap: 1.4rem; }
+
+.card-blue .works a {
+  font-size: var(--base-font-size);
+  line-height: 1.35;
+  font-weight: 400;
+  color: #0066cc;
+}

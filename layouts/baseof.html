@@ -39,6 +39,8 @@
     <link rel="stylesheet" type="text/css" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" />
     {{ end }} {{ with resources.Get "css/home.css" | minify | fingerprint }}
     <link rel="stylesheet" type="text/css" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" />
+    {{ end }} {{ with resources.Match "css/pubs/*.css" | resources.Concat "css/pubs.css" | minify | fingerprint }}
+    <link rel="stylesheet" type="text/css" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" />
     {{ end }} {{ with resources.Get "css/prose.css" | minify | fingerprint }}
     <link rel="stylesheet" type="text/css" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" />
     {{ end }}
