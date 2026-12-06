@@ -1,0 +1,130 @@
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("/fonts/SourceSerif4.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Raleway";
+  src: url("/fonts/Raleway.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --theme: #e85a48;
+  --bg: #fafafa;
+  --color: #000;
+  --base-font-size: 1.125rem; /* 18px at the browser default */
+  --spacing: calc(1.1 * var(--base-font-size));
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-serif: "Source Serif 4", ui-serif, Georgia, serif;
+  --font-raleway: Raleway, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--color);
+  font-size: var(--base-font-size);
+  line-height: 1.6;
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+}
+
+/* RESET */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: var(--theme);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--theme);
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+blockquote {
+  overflow-wrap: break-word;
+  margin: 0 0 var(--spacing) 0;
+}
+
+p:last-child,
+blockquote:last-child,
+ul:last-child,
+ol:last-child,
+pre:last-child {
+  margin-bottom: 0px;
+}
+
+h1 {
+  font-size: 2.625rem;
+  line-height: 1.2;
+  font-family: var(--font-sans);
+  color: var(--theme);
+}
+
+h2 {
+  font-size: 2.0625rem;
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: 1.625rem;
+  line-height: 1.2;
+  font-family: var(--font-sans);
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 0.8125rem;
+}

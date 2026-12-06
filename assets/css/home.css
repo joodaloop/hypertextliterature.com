@@ -1,0 +1,205 @@
+.home {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 7rem 1.4rem 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem 4rem;
+}
+
+.intro h1 {
+  flex: 1 1 400px;
+  margin: 0;
+  font-size: 8rem;
+  line-height: 0.94;
+  letter-spacing: -0.05em;
+  font-weight: 400;
+  color: #000;
+}
+
+.tagline {
+  flex: 1 1 300px;
+  margin: 0;
+  padding: 0.5rem 0;
+  font-size: 2rem;
+  line-height: 1.16;
+}
+
+.tagline a {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.tagline .judah { color: #1a1a6e; }
+.tagline .nihal { color: #0b64b0; }
+
+.announce {
+  max-width: 810px;
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.16;
+}
+
+/* Cards */
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 24px;
+  box-shadow: inset 0 -2px 8px rgba(0, 0, 0, 0.15);
+  min-height: 589px;
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 2rem;
+}
+
+.card-head h2 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 4rem;
+  line-height: 1.17;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  font-size: 2rem;
+  line-height: 1.19;
+  white-space: nowrap;
+}
+
+.meta .words { opacity: 0.6; }
+
+.card-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 4rem;
+  padding: 0 2rem 2rem;
+}
+
+.card-body > * { flex: 1 1 320px; }
+
+.works {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Blue card */
+
+.card-blue {
+  background: #f0f0f0;
+}
+
+.card-blue .card-head {
+  min-height: 116px;
+  align-items: center;
+  color: #fff;
+  background: linear-gradient(180deg, #8babe8 0%, #4667ac 100%);
+  border-radius: 24px 24px 0 0;
+}
+
+.card-blue {
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+.card-blue h2,
+.card-blue .meta { font-family: var(--font-raleway); }
+
+.card-blue .card-body {
+  padding-top: 2rem;
+}
+
+.card-blue .bio {
+  font-size: var(--base-font-size);
+  line-height: 1.55;
+}
+
+.card-blue .bio p { margin-bottom: 1.5rem; }
+.card-blue .bio a { color: #000; text-decoration: underline; }
+
+.card-blue .works { gap: 1.4rem; }
+
+.card-blue .works a {
+  font-size: var(--base-font-size);
+  line-height: 1.35;
+  font-weight: 400;
+  color: #0066cc;
+}
+
+/* White card */
+
+.card-white {
+  background: #fff;
+  font-family: var(--font-serif);
+}
+
+.card-white .card-head { align-items: flex-start; }
+
+.card-white h2 {
+  max-width: 300px;
+  font-weight: 700;
+  font-size: 5rem;
+  line-height: 0.8;
+  padding-top: 0.5rem;
+}
+
+.card-white .meta { font-size: 2rem; }
+
+.card-white .bio {
+  font-size: var(--base-font-size);
+  line-height: 1.4;
+  max-width: 425px;
+  margin-top: 0.5rem;
+}
+
+.card-white .bio a { color: #000; text-decoration: underline; }
+
+.boxes {
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.boxes li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+}
+
+.boxes li::before {
+  content: "";
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  background: #000;
+  -webkit-mask: var(--sparkle) center / contain no-repeat;
+  mask: var(--sparkle) center / contain no-repeat;
+  transform: translateY(0.1rem);
+}
+
+.boxes a {
+  font-size: 1.25rem;
+  line-height: 1.35;
+  color: #000;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-skip-ink: auto;
+}
+
+.card-white {
+  --sparkle: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><path d='M 5 0 C 4 4 4 4 0 5 C 4 6 4 6 5 10 C 6 6 6 6 10 5 C 6 4 6 4 5 0 z M 5 2.5 C 5.5 4.5 5.5 4.5 7.5 5 C 5.5 5.5 5.5 5.5 5 7.5 C 4.5 5.5 4.5 5.5 2.5 5 C 4.5 4.5 4.5 4.5 5 2.5 z'/></svg>");
+}
